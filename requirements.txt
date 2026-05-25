@@ -1,0 +1,4 @@
+bdsf>=1.10
+astropy>=5.0
+matplotlib>=3.5
+numpy>=1.20
